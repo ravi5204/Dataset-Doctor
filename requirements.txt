@@ -1,0 +1,14 @@
+
+streamlit
+pandas
+numpy
+plotly
+scikit-learn
+openpyxl
+pyspellchecker
+streamlit-mic-recorder
+gTTS
+python-docx
+xlrd
+pypdf
+reportlab
